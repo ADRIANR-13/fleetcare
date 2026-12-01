@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
 
 # Compiled output
@@ -42,3 +43,19 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+=======
+# Backend Spring Boot
+demo/target/
+demo/.idea/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Archivos privados
+.env
+**/.env
+
+# Visual Studio Code
+.vscode/
+>>>>>>> origin/main
